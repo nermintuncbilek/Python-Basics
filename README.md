@@ -13,4 +13,4 @@ Each folder represents a fundamental topic in Python programming.
 - Practice Exercises
 
 ## Goal
-My goal is to learn Python basics before and build a strong foundation before diving into Data Science and Machine Learning.
+My goal is to learn Python basics first and build a strong foundation before diving into Data Science and Machine Learning.
